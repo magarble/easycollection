@@ -39,10 +39,6 @@ A Blender addon that provides quick keyboard shortcuts for managing collection v
 
 Created by Gemini (Mag's Easy Collection Tool)
 
-## License
-
-Please refer to the LICENSE file for usage terms.
-
 ## Support
 
 For issues, feature requests, or contributions, please open an issue or submit a pull request on GitHub.
